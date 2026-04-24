@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+models/piper/*.onnx
+models/piper/*.onnx.json
+models/piper/*.pth

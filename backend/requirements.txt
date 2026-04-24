@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+faster-whisper
+argostranslate
+piper-tts
+python-multipart
+soundfile
+numpy

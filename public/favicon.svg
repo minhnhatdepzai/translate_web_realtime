@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Minimal favicon for the realtime translator demo. The design is
+  intentionally simple: a circular background with an arrow to hint
+  at translation. You may replace this with your own icon if
+  desired.
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <circle cx="32" cy="32" r="30" fill="#2563EB" />
+  <path
+    d="M24 20l16 12-16 12V20z"
+    fill="#FFFFFF"
+  />
+</svg>

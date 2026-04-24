@@ -1,0 +1,8 @@
+{
+  "name": "LiveTranslate",
+  "description": "Real-time voice-to-voice translation app.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": []
+}
